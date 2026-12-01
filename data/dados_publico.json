@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "30/11/2026 08:03",
+    "atualizado_em": "01/12/2026 08:57",
     "modo_atualizacao": "planilha",
     "base_historica_id": "0b26f4f9ebb0fbf7090fcc23860c2f32782e8db89c7cdaf64d365c55d9ac206b",
     "base_historica_em": "16/11/2026 08:27",
@@ -2314,6 +2314,10 @@
             "data": "2026-11-25"
         },
         {
+            "matricula": "INSPETOR_27",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_48",
             "data": "2024-03-05"
         },
@@ -4562,6 +4566,14 @@
             "data": "2026-10-29"
         },
         {
+            "matricula": "INSPETOR_43",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_43",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_42",
             "data": "2025-05-30"
         },
@@ -5362,6 +5374,22 @@
             "data": "2026-10-26"
         },
         {
+            "matricula": "INSPETOR_19",
+            "data": "2026-11-24"
+        },
+        {
+            "matricula": "INSPETOR_19",
+            "data": "2026-11-25"
+        },
+        {
+            "matricula": "INSPETOR_19",
+            "data": "2026-11-29"
+        },
+        {
+            "matricula": "INSPETOR_19",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_04",
             "data": "2025-05-30"
         },
@@ -5998,6 +6026,18 @@
             "data": "2026-11-19"
         },
         {
+            "matricula": "INSPETOR_04",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_04",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_04",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_39",
             "data": "2024-01-22"
         },
@@ -6432,6 +6472,18 @@
         {
             "matricula": "INSPETOR_39",
             "data": "2026-11-18"
+        },
+        {
+            "matricula": "INSPETOR_39",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_39",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_39",
+            "data": "2026-11-30"
         },
         {
             "matricula": "INSPETOR_35",
@@ -8074,6 +8126,14 @@
             "data": "2026-10-31"
         },
         {
+            "matricula": "INSPETOR_11",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_11",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_28",
             "data": "2025-05-30"
         },
@@ -8402,6 +8462,10 @@
             "data": "2026-11-25"
         },
         {
+            "matricula": "INSPETOR_28",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_05",
             "data": "2025-06-17"
         },
@@ -8696,6 +8760,14 @@
         {
             "matricula": "INSPETOR_05",
             "data": "2026-11-27"
+        },
+        {
+            "matricula": "INSPETOR_05",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_05",
+            "data": "2026-11-30"
         },
         {
             "matricula": "INSPETOR_06",
@@ -9560,6 +9632,18 @@
         {
             "matricula": "INSPETOR_23",
             "data": "2026-11-18"
+        },
+        {
+            "matricula": "INSPETOR_23",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_23",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_23",
+            "data": "2026-11-30"
         },
         {
             "matricula": "INSPETOR_29",
@@ -11034,6 +11118,10 @@
             "data": "2026-11-14"
         },
         {
+            "matricula": "INSPETOR_49",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_32",
             "data": "2025-05-30"
         },
@@ -11516,6 +11604,34 @@
         {
             "matricula": "INSPETOR_32",
             "data": "2026-11-04"
+        },
+        {
+            "matricula": "INSPETOR_32",
+            "data": "2026-11-06"
+        },
+        {
+            "matricula": "INSPETOR_32",
+            "data": "2026-11-27"
+        },
+        {
+            "matricula": "INSPETOR_32",
+            "data": "2026-11-27"
+        },
+        {
+            "matricula": "INSPETOR_32",
+            "data": "2026-11-27"
+        },
+        {
+            "matricula": "INSPETOR_32",
+            "data": "2026-11-27"
+        },
+        {
+            "matricula": "INSPETOR_32",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_32",
+            "data": "2026-11-30"
         },
         {
             "matricula": "INSPETOR_07",
@@ -12260,6 +12376,10 @@
         {
             "matricula": "INSPETOR_36",
             "data": "2026-11-25"
+        },
+        {
+            "matricula": "INSPETOR_36",
+            "data": "2026-11-30"
         },
         {
             "matricula": "INSPETOR_12",
@@ -13566,6 +13686,10 @@
             "data": "2026-11-23"
         },
         {
+            "matricula": "INSPETOR_25",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_18",
             "data": "2024-03-19"
         },
@@ -14056,6 +14180,10 @@
         {
             "matricula": "INSPETOR_18",
             "data": "2026-11-25"
+        },
+        {
+            "matricula": "INSPETOR_18",
+            "data": "2026-11-26"
         },
         {
             "matricula": "INSPETOR_26",
@@ -15078,6 +15206,14 @@
             "data": "2026-11-13"
         },
         {
+            "matricula": "INSPETOR_33",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_33",
+            "data": "2026-11-30"
+        },
+        {
             "matricula": "INSPETOR_17",
             "data": "2025-05-30"
         },
@@ -15344,6 +15480,14 @@
         {
             "matricula": "INSPETOR_17",
             "data": "2026-10-22"
+        },
+        {
+            "matricula": "INSPETOR_17",
+            "data": "2026-11-13"
+        },
+        {
+            "matricula": "INSPETOR_17",
+            "data": "2026-11-13"
         },
         {
             "matricula": "INSPETOR_40",
@@ -15832,6 +15976,14 @@
         {
             "matricula": "INSPETOR_40",
             "data": "2026-11-18"
+        },
+        {
+            "matricula": "INSPETOR_40",
+            "data": "2026-11-30"
+        },
+        {
+            "matricula": "INSPETOR_40",
+            "data": "2026-11-30"
         },
         {
             "matricula": "INSPETOR_47",
