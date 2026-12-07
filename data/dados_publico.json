@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "07/12/2026 08:07",
+    "atualizado_em": "07/12/2026 08:26",
     "modo_atualizacao": "planilha",
     "base_historica_id": "0b26f4f9ebb0fbf7090fcc23860c2f32782e8db89c7cdaf64d365c55d9ac206b",
     "base_historica_em": "16/11/2026 08:27",
@@ -7,6 +7,13 @@
         {
             "matricula": "INSPETOR_01",
             "nome": "Jose Izidio",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 10,
+            "meta_01_10": 4,
+            "meta_11_20": 3,
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -44,18 +51,18 @@
                     "meta_11_20": 3,
                     "meta_21_31": 3
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 10,
-            "meta_01_10": 4,
-            "meta_11_20": 3,
-            "meta_21_31": 3
+            }
         },
         {
             "matricula": "INSPETOR_02",
             "nome": "Adelson Silva",
+            "area": "MANUTENÇÃO",
+            "subarea": "AT",
+            "classificacao": "Inspeção",
+            "meta_mes": 2,
+            "meta_01_10": 1,
+            "meta_11_20": 1,
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "MANUTENÇÃO",
@@ -93,18 +100,18 @@
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
-            "area": "MANUTENÇÃO",
-            "subarea": "AT",
-            "classificacao": "Inspeção",
-            "meta_mes": 2,
-            "meta_01_10": 1,
-            "meta_11_20": 1,
-            "meta_21_31": 0
+            }
         },
         {
             "matricula": "INSPETOR_03",
             "nome": "Juscelino Fontenele",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Inspeção",
+            "meta_mes": 2,
+            "meta_01_10": 1,
+            "meta_11_20": 1,
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -142,18 +149,18 @@
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Inspeção",
-            "meta_mes": 2,
-            "meta_01_10": 1,
-            "meta_11_20": 1,
-            "meta_21_31": 0
+            }
         },
         {
             "matricula": "INSPETOR_04",
             "nome": "Anderson Duarte",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 10,
+            "meta_01_10": 4,
+            "meta_11_20": 3,
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -191,85 +198,36 @@
                     "meta_11_20": 3,
                     "meta_21_31": 3
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 10,
-            "meta_01_10": 4,
-            "meta_11_20": 3,
-            "meta_21_31": 3
+            }
         },
         {
             "matricula": "INSPETOR_05",
             "nome": "Cassio Araujo",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-11": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-10": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-12": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                }
-            },
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_06",
-            "nome": "Antonio Franco",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-11": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-10": {
                     "area": "STC",
@@ -283,24 +241,73 @@
                 "2026-12": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_06",
+            "nome": "Antonio Franco",
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Ciclo+10",
             "meta_mes": 10,
             "meta_01_10": 4,
             "meta_11_20": 3,
-            "meta_21_31": 3
+            "meta_21_31": 3,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-11": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-10": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                }
+            }
         },
         {
             "matricula": "INSPETOR_07",
             "nome": "Antonio Amorim",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Inspeção",
+            "meta_mes": 2,
+            "meta_01_10": 1,
+            "meta_11_20": 1,
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -338,67 +345,67 @@
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Inspeção",
-            "meta_mes": 2,
-            "meta_01_10": 1,
-            "meta_11_20": 1,
-            "meta_21_31": 0
+            }
         },
         {
             "matricula": "INSPETOR_08",
             "nome": "Antonio Genildo",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-11": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-10": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-12": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                }
-            },
             "area": "RECUPERAÇÃO",
             "subarea": "RECUPERAÇÃO",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
+            "meta_21_31": 0,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-11": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-10": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                }
+            }
         },
         {
             "matricula": "INSPETOR_09",
             "nome": "Kenilson De",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 10,
+            "meta_01_10": 4,
+            "meta_11_20": 3,
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -436,89 +443,40 @@
                     "meta_11_20": 3,
                     "meta_21_31": 3
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 10,
-            "meta_01_10": 4,
-            "meta_11_20": 3,
-            "meta_21_31": 3
+            }
         },
         {
             "matricula": "INSPETOR_10",
             "nome": "Antonio Carlos",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-11": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-10": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-12": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                }
-            },
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Ciclo+10",
             "meta_mes": 10,
             "meta_01_10": 4,
             "meta_11_20": 3,
-            "meta_21_31": 3
-        },
-        {
-            "matricula": "INSPETOR_11",
-            "nome": "Charles Dos",
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 },
                 "2026-11": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 },
                 "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -526,124 +484,173 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_11",
+            "nome": "Charles Dos",
             "area": "MANUTENÇÃO",
             "subarea": "AT",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
+            "meta_21_31": 0,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-11": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                }
+            }
         },
         {
             "matricula": "INSPETOR_12",
             "nome": "Delson Clemente",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-11": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-12": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                }
-            },
             "area": "MANUTENÇÃO",
             "subarea": "RD",
             "classificacao": "Ciclo+10",
             "meta_mes": 10,
             "meta_01_10": 4,
             "meta_11_20": 3,
-            "meta_21_31": 3
+            "meta_21_31": 3,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-11": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                }
+            }
         },
         {
             "matricula": "INSPETOR_13",
             "nome": "Daniel Silva",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-11": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-10": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-12": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                }
-            },
             "area": "RECUPERAÇÃO",
             "subarea": "RECUPERAÇÃO",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
+            "meta_21_31": 0,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-11": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-10": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                }
+            }
         },
         {
             "matricula": "INSPETOR_14",
             "nome": "Danrley Veras",
+            "area": "MANUTENÇÃO",
+            "subarea": "RD",
+            "classificacao": "Inspeção",
+            "meta_mes": 2,
+            "meta_01_10": 1,
+            "meta_11_20": 1,
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "MANUTENÇÃO",
@@ -681,102 +688,53 @@
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
-            "area": "MANUTENÇÃO",
-            "subarea": "RD",
-            "classificacao": "Inspeção",
-            "meta_mes": 2,
-            "meta_01_10": 1,
-            "meta_11_20": 1,
-            "meta_21_31": 0
+            }
         },
         {
             "matricula": "INSPETOR_15",
             "nome": "Elismar Ribeiro",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT/RD",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 4,
-                    "meta_01_10": 2,
-                    "meta_11_20": 1,
-                    "meta_21_31": 1
-                },
-                "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT/RD",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                }
-            },
             "area": "MANUTENÇÃO",
             "subarea": "AT/RD",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_16",
-            "nome": "Denil Vilar",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT/RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 4,
+                    "meta_01_10": 2,
                     "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-11": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "meta_21_31": 1
                 },
                 "2026-10": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-12": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT/RD",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_16",
+            "nome": "Denil Vilar",
             "area": "RECUPERAÇÃO",
             "subarea": "RECUPERAÇÃO",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_17",
-            "nome": "Denilson Silva",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -784,8 +742,8 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -793,8 +751,8 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -802,128 +760,128 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_17",
+            "nome": "Denilson Silva",
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_18",
-            "nome": "Jaias De",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 8,
-                    "meta_01_10": 3,
-                    "meta_11_20": 3,
-                    "meta_21_31": 2
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-11": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 8,
-                    "meta_01_10": 3,
-                    "meta_11_20": 3,
-                    "meta_21_31": 2
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-10": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 8,
-                    "meta_01_10": 3,
-                    "meta_11_20": 3,
-                    "meta_21_31": 2
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-12": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 8,
-                    "meta_01_10": 3,
-                    "meta_11_20": 3,
-                    "meta_21_31": 2
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_18",
+            "nome": "Jaias De",
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Ciclo+10",
             "meta_mes": 8,
             "meta_01_10": 3,
             "meta_11_20": 3,
-            "meta_21_31": 2
-        },
-        {
-            "matricula": "INSPETOR_19",
-            "nome": "Fabio Rodrigo",
+            "meta_21_31": 2,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 },
                 "2026-11": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 },
                 "2026-10": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 },
                 "2026-12": {
                     "area": "STC",
                     "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_19",
+            "nome": "Fabio Rodrigo",
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_20",
-            "nome": "Felipe Carlos",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -931,8 +889,8 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -940,8 +898,8 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -949,244 +907,244 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_20",
+            "nome": "Felipe Carlos",
             "area": "MANUTENÇÃO",
             "subarea": "AT",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
+            "meta_21_31": 0,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-11": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                }
+            }
         },
         {
             "matricula": "INSPETOR_21",
             "nome": "Jonatas Rozeno",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 4,
-                    "meta_01_10": 2,
-                    "meta_11_20": 1,
-                    "meta_21_31": 1
-                },
-                "2026-11": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 4,
-                    "meta_01_10": 2,
-                    "meta_11_20": 1,
-                    "meta_21_31": 1
-                },
-                "2026-10": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 4,
-                    "meta_01_10": 2,
-                    "meta_11_20": 1,
-                    "meta_21_31": 1
-                },
-                "2026-12": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 4,
-                    "meta_01_10": 2,
-                    "meta_11_20": 1,
-                    "meta_21_31": 1
-                }
-            },
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Ciclo+10",
             "meta_mes": 4,
             "meta_01_10": 2,
             "meta_11_20": 1,
-            "meta_21_31": 1
+            "meta_21_31": 1,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 4,
+                    "meta_01_10": 2,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-11": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 4,
+                    "meta_01_10": 2,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-10": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 4,
+                    "meta_01_10": 2,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 4,
+                    "meta_01_10": 2,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                }
+            }
         },
         {
             "matricula": "INSPETOR_22",
             "nome": "Francisco Jose",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-11": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-12": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                }
-            },
             "area": "MANUTENÇÃO",
             "subarea": "AT",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
+            "meta_21_31": 0,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-11": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                }
+            }
         },
         {
             "matricula": "INSPETOR_23",
             "nome": "Francisco Mateus",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-11": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-10": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-12": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                }
-            },
             "area": "OBRAS",
             "subarea": "OBRAS",
             "classificacao": "Ciclo+10",
             "meta_mes": 10,
             "meta_01_10": 4,
             "meta_11_20": 3,
-            "meta_21_31": 3
+            "meta_21_31": 3,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-11": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-10": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-12": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                }
+            }
         },
         {
             "matricula": "INSPETOR_24",
             "nome": "Gabriel Lima",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-11": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-12": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                }
-            },
             "area": "MANUTENÇÃO",
             "subarea": "RD",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_25",
-            "nome": "Lucas Oliveira",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 3,
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
-                    "meta_21_31": 1
+                    "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 3,
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
-                    "meta_21_31": 1
+                    "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -1194,26 +1152,75 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 3,
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
-                    "meta_21_31": 1
+                    "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_25",
+            "nome": "Lucas Oliveira",
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Ciclo+10",
             "meta_mes": 3,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 1
+            "meta_21_31": 1,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 3,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-11": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 3,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-10": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 3,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                }
+            }
         },
         {
             "matricula": "INSPETOR_26",
             "nome": "Iannara Silva",
+            "area": "MANUTENÇÃO",
+            "subarea": "RD",
+            "classificacao": "Inspeção",
+            "meta_mes": 2,
+            "meta_01_10": 1,
+            "meta_11_20": 1,
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "MANUTENÇÃO",
@@ -1251,18 +1258,18 @@
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
-            "area": "MANUTENÇÃO",
-            "subarea": "RD",
-            "classificacao": "Inspeção",
-            "meta_mes": 2,
-            "meta_01_10": 1,
-            "meta_11_20": 1,
-            "meta_21_31": 0
+            }
         },
         {
             "matricula": "INSPETOR_27",
             "nome": "Paulo Roberto",
+            "area": "MANUTENÇÃO",
+            "subarea": "RD",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 10,
+            "meta_01_10": 4,
+            "meta_11_20": 3,
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "MANUTENÇÃO",
@@ -1300,18 +1307,18 @@
                     "meta_11_20": 3,
                     "meta_21_31": 3
                 }
-            },
-            "area": "MANUTENÇÃO",
-            "subarea": "RD",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 10,
-            "meta_01_10": 4,
-            "meta_11_20": 3,
-            "meta_21_31": 3
+            }
         },
         {
             "matricula": "INSPETOR_28",
             "nome": "Victor Jardel",
+            "area": "MANUTENÇÃO",
+            "subarea": "RD",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 8,
+            "meta_01_10": 3,
+            "meta_11_20": 3,
+            "meta_21_31": 2,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "MANUTENÇÃO",
@@ -1349,18 +1356,18 @@
                     "meta_11_20": 3,
                     "meta_21_31": 2
                 }
-            },
-            "area": "MANUTENÇÃO",
-            "subarea": "RD",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 8,
-            "meta_01_10": 3,
-            "meta_11_20": 3,
-            "meta_21_31": 2
+            }
         },
         {
             "matricula": "INSPETOR_29",
             "nome": "Adelino Gomes",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 10,
+            "meta_01_10": 4,
+            "meta_11_20": 3,
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -1398,18 +1405,18 @@
                     "meta_11_20": 3,
                     "meta_21_31": 3
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 10,
-            "meta_01_10": 4,
-            "meta_11_20": 3,
-            "meta_21_31": 3
+            }
         },
         {
             "matricula": "INSPETOR_30",
             "nome": "Joacy Cantanhede",
+            "area": "MANUTENÇÃO",
+            "subarea": "RD",
+            "classificacao": "Inspeção",
+            "meta_mes": 2,
+            "meta_01_10": 1,
+            "meta_11_20": 1,
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "MANUTENÇÃO",
@@ -1447,18 +1454,18 @@
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
-            "area": "MANUTENÇÃO",
-            "subarea": "RD",
-            "classificacao": "Inspeção",
-            "meta_mes": 2,
-            "meta_01_10": 1,
-            "meta_11_20": 1,
-            "meta_21_31": 0
+            }
         },
         {
             "matricula": "INSPETOR_31",
             "nome": "Ananias Gomes",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Inspeção",
+            "meta_mes": 2,
+            "meta_01_10": 1,
+            "meta_11_20": 1,
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -1496,18 +1503,18 @@
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Inspeção",
-            "meta_mes": 2,
-            "meta_01_10": 1,
-            "meta_11_20": 1,
-            "meta_21_31": 0
+            }
         },
         {
             "matricula": "INSPETOR_32",
             "nome": "Carlos Jose",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 10,
+            "meta_01_10": 4,
+            "meta_11_20": 3,
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -1545,18 +1552,18 @@
                     "meta_11_20": 3,
                     "meta_21_31": 3
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 10,
-            "meta_01_10": 4,
-            "meta_11_20": 3,
-            "meta_21_31": 3
+            }
         },
         {
             "matricula": "INSPETOR_33",
             "nome": "Helio Dos",
+            "area": "STC",
+            "subarea": "STC",
+            "classificacao": "Inspeção",
+            "meta_mes": 2,
+            "meta_01_10": 1,
+            "meta_11_20": 1,
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "STC",
@@ -1594,18 +1601,18 @@
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
-            "area": "STC",
-            "subarea": "STC",
-            "classificacao": "Inspeção",
-            "meta_mes": 2,
-            "meta_01_10": 1,
-            "meta_11_20": 1,
-            "meta_21_31": 0
+            }
         },
         {
             "matricula": "INSPETOR_34",
             "nome": "Coriolando Souza",
+            "area": "MANUTENÇÃO",
+            "subarea": "RD",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 10,
+            "meta_01_10": 4,
+            "meta_11_20": 3,
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "MANUTENÇÃO",
@@ -1643,18 +1650,18 @@
                     "meta_11_20": 3,
                     "meta_21_31": 3
                 }
-            },
-            "area": "MANUTENÇÃO",
-            "subarea": "RD",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 10,
-            "meta_01_10": 4,
-            "meta_11_20": 3,
-            "meta_21_31": 3
+            }
         },
         {
             "matricula": "INSPETOR_35",
             "nome": "Francisco Das",
+            "area": "MANUTENÇÃO",
+            "subarea": "RD",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 8,
+            "meta_01_10": 3,
+            "meta_11_20": 3,
+            "meta_21_31": 2,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "MANUTENÇÃO",
@@ -1692,89 +1699,40 @@
                     "meta_11_20": 3,
                     "meta_21_31": 2
                 }
-            },
-            "area": "MANUTENÇÃO",
-            "subarea": "RD",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 8,
-            "meta_01_10": 3,
-            "meta_11_20": 3,
-            "meta_21_31": 2
+            }
         },
         {
             "matricula": "INSPETOR_36",
             "nome": "Isaac Daniel",
-            "metas_por_referencia": {
-                "2026-09": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-11": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                },
-                "2026-10": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
-                },
-                "2026-12": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
-                }
-            },
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Ciclo+10",
             "meta_mes": 10,
             "meta_01_10": 4,
             "meta_11_20": 3,
-            "meta_21_31": 3
-        },
-        {
-            "matricula": "INSPETOR_37",
-            "nome": "Marcos Williams",
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 },
                 "2026-11": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 },
                 "2026-10": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -1782,30 +1740,30 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_37",
+            "nome": "Marcos Williams",
             "area": "OBRAS",
             "subarea": "OBRAS",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_38",
-            "nome": "Natelson De",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -1813,8 +1771,8 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -1822,8 +1780,8 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -1831,48 +1789,48 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_38",
+            "nome": "Natelson De",
             "area": "RECUPERAÇÃO",
             "subarea": "RECUPERAÇÃO",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_39",
-            "nome": "Paulo Henrique",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -1880,48 +1838,48 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_39",
+            "nome": "Paulo Henrique",
             "area": "OBRAS",
             "subarea": "OBRAS",
             "classificacao": "Ciclo+10",
             "meta_mes": 10,
             "meta_01_10": 4,
             "meta_11_20": 3,
-            "meta_21_31": 3
-        },
-        {
-            "matricula": "INSPETOR_40",
-            "nome": "Isaac Valerio",
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Ciclo+10",
-                    "meta_mes": 8,
-                    "meta_01_10": 3,
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
                     "meta_11_20": 3,
-                    "meta_21_31": 2
+                    "meta_21_31": 3
                 },
                 "2026-11": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Ciclo+10",
-                    "meta_mes": 8,
-                    "meta_01_10": 3,
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
                     "meta_11_20": 3,
-                    "meta_21_31": 2
+                    "meta_21_31": 3
                 },
                 "2026-10": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -1929,48 +1887,48 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Ciclo+10",
-                    "meta_mes": 8,
-                    "meta_01_10": 3,
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
                     "meta_11_20": 3,
-                    "meta_21_31": 2
+                    "meta_21_31": 3
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_40",
+            "nome": "Isaac Valerio",
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Ciclo+10",
             "meta_mes": 8,
             "meta_01_10": 3,
             "meta_11_20": 3,
-            "meta_21_31": 2
-        },
-        {
-            "matricula": "INSPETOR_41",
-            "nome": "Ricardo Carvalho",
+            "meta_21_31": 2,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 },
                 "2026-11": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 },
                 "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -1978,30 +1936,30 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_41",
+            "nome": "Ricardo Carvalho",
             "area": "MANUTENÇÃO",
             "subarea": "AT",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_42",
-            "nome": "Jose Ladislau",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2009,8 +1967,8 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2018,39 +1976,39 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "STC",
-                    "subarea": "STC",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "STC",
-                    "subarea": "STC",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_42",
+            "nome": "Jose Ladislau",
             "area": "STC",
             "subarea": "STC",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_43",
-            "nome": "Simao Alves",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2058,8 +2016,8 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2067,39 +2025,39 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 },
                 "2026-12": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "AT",
+                    "area": "STC",
+                    "subarea": "STC",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_43",
+            "nome": "Simao Alves",
             "area": "MANUTENÇÃO",
             "subarea": "AT",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_44",
-            "nome": "Ulysses Souza",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2107,8 +2065,8 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2116,8 +2074,8 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2125,30 +2083,30 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_44",
+            "nome": "Ulysses Souza",
             "area": "OBRAS",
             "subarea": "OBRAS",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_45",
-            "nome": "Robert Soares",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2156,17 +2114,17 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2174,30 +2132,30 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "MANUTENÇÃO",
-                    "subarea": "RD",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 10,
-                    "meta_01_10": 4,
-                    "meta_11_20": 3,
-                    "meta_21_31": 3
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_45",
+            "nome": "Robert Soares",
             "area": "MANUTENÇÃO",
             "subarea": "RD",
             "classificacao": "Ciclo+10",
             "meta_mes": 10,
             "meta_01_10": 4,
             "meta_11_20": 3,
-            "meta_21_31": 3
-        },
-        {
-            "matricula": "INSPETOR_46",
-            "nome": "Gabriel Christian",
+            "meta_21_31": 3,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2205,17 +2163,17 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 },
                 "2026-10": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2223,30 +2181,30 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "OBRAS",
-                    "subarea": "OBRAS",
-                    "classificacao": "Inspeção",
-                    "meta_mes": 2,
-                    "meta_01_10": 1,
-                    "meta_11_20": 1,
-                    "meta_21_31": 0
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_46",
+            "nome": "Gabriel Christian",
             "area": "OBRAS",
             "subarea": "OBRAS",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_47",
-            "nome": "Francisco Idelmar",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2254,8 +2212,8 @@
                     "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2263,8 +2221,8 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2272,48 +2230,48 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "RECUPERAÇÃO",
-                    "subarea": "RECUPERAÇÃO",
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_47",
+            "nome": "Francisco Idelmar",
             "area": "RECUPERAÇÃO",
             "subarea": "RECUPERAÇÃO",
             "classificacao": "Inspeção",
             "meta_mes": 2,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 0
-        },
-        {
-            "matricula": "INSPETOR_48",
-            "nome": "Eduardo Paulo",
+            "meta_21_31": 0,
             "metas_por_referencia": {
                 "2026-09": {
-                    "area": "RELACIONAMENTO",
-                    "subarea": "RELACIONAMENTO",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 3,
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
-                    "meta_21_31": 1
+                    "meta_21_31": 0
                 },
                 "2026-11": {
-                    "area": "RELACIONAMENTO",
-                    "subarea": "RELACIONAMENTO",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 3,
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
-                    "meta_21_31": 1
+                    "meta_21_31": 0
                 },
                 "2026-10": {
-                    "area": "RELACIONAMENTO",
-                    "subarea": "RELACIONAMENTO",
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
                     "classificacao": "Inspeção",
                     "meta_mes": 2,
                     "meta_01_10": 1,
@@ -2321,26 +2279,75 @@
                     "meta_21_31": 0
                 },
                 "2026-12": {
-                    "area": "RELACIONAMENTO",
-                    "subarea": "RELACIONAMENTO",
-                    "classificacao": "Ciclo+10",
-                    "meta_mes": 3,
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
                     "meta_01_10": 1,
                     "meta_11_20": 1,
-                    "meta_21_31": 1
+                    "meta_21_31": 0
                 }
-            },
+            }
+        },
+        {
+            "matricula": "INSPETOR_48",
+            "nome": "Eduardo Paulo",
             "area": "RELACIONAMENTO",
             "subarea": "RELACIONAMENTO",
             "classificacao": "Ciclo+10",
             "meta_mes": 3,
             "meta_01_10": 1,
             "meta_11_20": 1,
-            "meta_21_31": 1
+            "meta_21_31": 1,
+            "metas_por_referencia": {
+                "2026-09": {
+                    "area": "RELACIONAMENTO",
+                    "subarea": "RELACIONAMENTO",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 3,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-11": {
+                    "area": "RELACIONAMENTO",
+                    "subarea": "RELACIONAMENTO",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 3,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-10": {
+                    "area": "RELACIONAMENTO",
+                    "subarea": "RELACIONAMENTO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "RELACIONAMENTO",
+                    "subarea": "RELACIONAMENTO",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 3,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                }
+            }
         },
         {
             "matricula": "INSPETOR_49",
             "nome": "Jeferson Dos",
+            "area": "OBRAS",
+            "subarea": "OBRAS",
+            "classificacao": "Ciclo+10",
+            "meta_mes": 4,
+            "meta_01_10": 2,
+            "meta_11_20": 1,
+            "meta_21_31": 1,
             "metas_por_referencia": {
                 "2026-09": {
                     "area": "OBRAS",
@@ -2378,14 +2385,7 @@
                     "meta_11_20": 1,
                     "meta_21_31": 1
                 }
-            },
-            "area": "OBRAS",
-            "subarea": "OBRAS",
-            "classificacao": "Ciclo+10",
-            "meta_mes": 4,
-            "meta_01_10": 2,
-            "meta_11_20": 1,
-            "meta_21_31": 1
+            }
         }
     ],
     "inspecoes": [
