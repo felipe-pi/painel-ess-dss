@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ranking de inspeções | Painel ESS</title>
+    <link rel="stylesheet" href="./assents/css/style.css?v=ranking1" />
+    <link rel="stylesheet" href="./assents/css/ranking.css?v=ranking1" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  </head>
+  <body>
+    <div class="mobile-header"><button id="menuToggle" class="menu-btn" aria-label="Abrir menu" aria-expanded="false">&#9776;</button><span>ESS · Ranking</span></div>
+    <aside class="sidebar" id="sidebar"><nav>
+      <a href="index.html" class="menu-item"><i class="fa-solid fa-chart-column"></i>Dashboard</a>
+      <a href="dss.html" class="menu-item"><i class="fa-solid fa-comments"></i>DSS</a>
+      <a href="altas_horas.html" class="menu-item"><i class="fa-solid fa-clock"></i>Altas Horas</a>
+      <a href="ranking.html" class="menu-item active" aria-current="page"><i class="fa-solid fa-ranking-star"></i>Ranking</a>
+    </nav></aside>
+    <main class="main-content"><div class="container ranking-container">
+      <p class="ranking-eyebrow">HISTÓRICO DE INSPEÇÕES</p>
+      <h1>Ranking</h1>
+      <p class="ranking-intro">Volume de realizações e compromisso com os prazos, lado a lado.</p>
+      <p class="atualizado">Dados atualizados em <span id="rankingAtualizado">carregando…</span></p>
+      <div id="rankingErro" class="ranking-aviso" role="alert" hidden></div>
+      <div class="filtros ranking-filtros">
+        <label>Período<select id="rankingMes" aria-label="Período"><option value="">Todos os meses</option></select></label>
+        <label>Área<select id="rankingArea" aria-label="Área"><option value="">Todas as áreas</option></select></label>
+        <label class="ranking-busca">Colaborador<input id="rankingBusca" aria-label="Colaborador" type="search" placeholder="Buscar por nome" /></label>
+        <button id="rankingLimpar" type="button">Limpar filtros</button>
+      </div>
+      <div class="ranking-resumo" aria-live="polite">
+        <div><span>Colaboradores</span><strong id="rankingPessoas">—</strong></div>
+        <div><span>Inspeções no período</span><strong id="rankingVolume">—</strong></div>
+        <div><span>Ciclos cumpridos / avaliados</span><strong id="rankingCiclos">—</strong></div>
+        <div><span>Aderência aos prazos</span><strong id="rankingTaxa">—</strong></div>
+      </div>
+      <p class="ranking-aviso" id="rankingCobertura"></p>
+      <div class="ranking-paineis">
+        <section class="ranking-painel" aria-labelledby="tituloVolume">
+          <div class="ranking-cabecalho"><span class="ranking-icone">01</span><div><h2 id="tituloVolume">Mais inspeções</h2><p>Todas as realizações registradas no período.</p></div></div>
+          <div class="ranking-tabela"><table><thead><tr><th scope="col">#</th><th scope="col">Colaborador</th><th scope="col">Inspeções</th><th scope="col">No prazo</th></tr></thead><tbody id="rankingTabelaVolume"></tbody></table></div>
+        </section>
+        <section class="ranking-painel" aria-labelledby="tituloPrazo">
+          <div class="ranking-cabecalho"><span class="ranking-icone ranking-icone-prazo">02</span><div><h2 id="tituloPrazo">Aderência aos prazos</h2><p>Metas atingidas dentro de cada ciclo encerrado.</p></div></div>
+          <div class="ranking-tabela"><table><thead><tr><th scope="col">#</th><th scope="col">Colaborador</th><th scope="col">Ciclos</th><th scope="col">Aderência</th></tr></thead><tbody id="rankingTabelaPrazo"></tbody></table></div>
+        </section>
+      </div>
+      <section id="rankingDetalhe" class="ranking-painel ranking-detalhe" hidden>
+        <div class="ranking-cabecalho"><div><h2 id="rankingNomeDetalhe"></h2><p>Histórico por mês e ciclo, considerando os filtros acima.</p></div></div>
+        <div class="ranking-tabela"><table><thead><tr><th scope="col">Mês</th><th scope="col">Classificação</th><th scope="col">Inspeções</th><th scope="col">1–10</th><th scope="col">11–20</th><th scope="col">21–fim do mês</th></tr></thead><tbody id="rankingMesesDetalhe"></tbody></table></div>
+      </section>
+      <details class="ranking-metodologia"><summary>Como os rankings são calculados</summary>
+        <p>Volume: soma das inspeções do ESS, incluindo Altas Horas já consolidadas no painel. Registros anteriores às metas cadastradas contam no volume, mas não na aderência.</p>
+        <p>Aderência: ciclos com meta atingida ÷ ciclos encerrados com meta positiva. Os ciclos são 1–10, 11–20 e 21 até o último dia do mês, sem sobreposição. Excesso em um ciclo não compensa outro. Metas zero e referências ausentes não entram no denominador.</p>
+        <p>Um ciclo só é avaliado no dia seguinte ao seu encerramento, até a data da última atualização dos dados ou hoje, o que ocorrer primeiro. Ciclos em andamento aparecem como “Aguardando prazo”.</p>
+        <p>Desempates: no volume, maior aderência e depois nome; na aderência, mais ciclos avaliados, maior volume e depois nome. A quantidade de ciclos é exibida para contextualizar o percentual.</p>
+        <p>Os prazos usam a data de execução registrada. A conciliação PMS mantém o maior total mensal entre as fontes, conforme a regra do painel; o ranking não comprova a data de envio ou sincronização dos checklists.</p>
+      </details>
+    </div></main>
+    <script src="./assents/js/metas.js?v=referencia-mensal2"></script>
+    <script src="./assents/js/ranking_regras.js?v=ranking1"></script>
+    <script src="./assents/js/ranking.js?v=ranking1"></script>
+  </body>
+</html>
