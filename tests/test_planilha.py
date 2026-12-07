@@ -108,6 +108,38 @@ class TestePlanilha(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'histórico público mudou'):
                 preparar(root)
 
+    def test_novas_metas_preservadas_pelo_mesmo_kit(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            root = Path(pasta)
+            base = self.criar_projeto(root)
+            antes = preparar(root)
+            aplicar(root, antes)
+            atualizado = ler_json(root / 'data/dados_publico.json')
+            p = atualizado['inspetores'][0]
+            p.pop('referencia_base')
+            p['metas_por_referencia'] = {
+                '2026-09': {'classificacao': 'Ciclo+10', 'meta_mes': 3,
+                            'meta_01_10': 1, 'meta_11_20': 1, 'meta_21_31': 1},
+                '2026-12': {'classificacao': 'Ciclo+10', 'meta_mes': 7,
+                            'meta_01_10': 3, 'meta_11_20': 2, 'meta_21_31': 2}}
+            escrever(root / 'data/dados_publico.json', atualizado)
+            depois = preparar(root)
+            self.assertEqual(depois['data/dados_publico.json']['inspecoes'],
+                             antes['data/dados_publico.json']['inspecoes'])
+            self.assertEqual(depois['scripts/ferias/estado.json'],
+                             antes['scripts/ferias/estado.json'])
+            novo = depois['data/dados_publico.json']['inspetores'][0]
+            self.assertEqual(novo['metas_por_referencia']['2026-12']['meta_mes'], 7)
+            self.assertNotIn('referencia_base', novo)
+            self.assertEqual(depois['data/dados_publico.json']['base_historica_id'], base['id'])
+            aplicar(root, depois)
+            self.assertEqual(preparar(root)['data/dados_publico.json']['inspetores'], [novo])
+            outro = copy.deepcopy(atualizado)
+            outro['inspetores'][0]['nome'] = 'Pessoa Diferente'
+            escrever(root / 'data/dados_publico.json', outro)
+            with self.assertRaisesRegex(ValueError, 'identidade/ordem'):
+                preparar(root)
+
     def test_ids_divergentes_e_data_invalida(self):
         with tempfile.TemporaryDirectory() as pasta:
             root = Path(pasta)

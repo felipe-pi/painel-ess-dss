@@ -141,3 +141,15 @@ Depois dessa conferência, execute a rotina completa e reative a tarefa:
 ```powershell
 Enable-ScheduledTask -TaskName 'Painel ESS - Atualizar e Publicar'
 ```
+
+
+## Manutenção das metas sem interromper o modo por planilha
+
+Quando o responsável publicar metas de um novo mês para os mesmos colaboradores,
+a rotina recebe essas metas no pull e as conserva nas próximas publicações.
+O kit e scripts/ferias/estado.json continuam os mesmos: não reinstale o kit para
+uma simples mudança de metas. A data atualizado_em continua indicando a última
+atualização das realizações, não a data de manutenção das metas.
+
+Cadastros com outra quantidade, identidade ou ordem exigem revisão e kit novo.
+Durante a cobertura, mantenha o agendamento antigo de Snowflake desativado.

@@ -34,6 +34,15 @@
                     "meta_01_10": 4,
                     "meta_11_20": 3,
                     "meta_21_31": 3
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "STC",
@@ -67,6 +76,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "MANUTENÇÃO",
                     "subarea": "AT",
                     "classificacao": "Inspeção",
@@ -114,6 +132,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "STC",
@@ -154,6 +181,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "STC",
@@ -187,6 +223,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "STC",
                     "subarea": "STC",
                     "classificacao": "Inspeção",
@@ -234,6 +279,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "STC",
@@ -274,6 +328,15 @@
                     "meta_01_10": 4,
                     "meta_11_20": 3,
                     "meta_21_31": 3
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "STC",
@@ -307,6 +370,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "RECUPERAÇÃO",
                     "subarea": "RECUPERAÇÃO",
                     "classificacao": "Inspeção",
@@ -354,6 +426,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "STC",
@@ -394,6 +475,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "STC",
@@ -427,6 +517,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "MANUTENÇÃO",
                     "subarea": "AT",
                     "classificacao": "Inspeção",
@@ -474,6 +573,15 @@
                     "meta_01_10": 4,
                     "meta_11_20": 3,
                     "meta_21_31": 3
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "MANUTENÇÃO",
@@ -514,6 +622,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "RECUPERAÇÃO",
@@ -547,6 +664,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "MANUTENÇÃO",
                     "subarea": "RD",
                     "classificacao": "Inspeção",
@@ -625,6 +751,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "RECUPERAÇÃO",
@@ -658,6 +793,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "STC",
                     "subarea": "STC",
                     "classificacao": "Inspeção",
@@ -705,6 +849,15 @@
                     "meta_01_10": 3,
                     "meta_11_20": 3,
                     "meta_21_31": 2
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 }
             },
             "area": "STC",
@@ -738,6 +891,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "STC",
                     "subarea": "STC",
                     "classificacao": "Inspeção",
@@ -785,6 +947,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "MANUTENÇÃO",
@@ -818,6 +989,15 @@
                     "meta_21_31": 1
                 },
                 "2026-10": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 4,
+                    "meta_01_10": 2,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-12": {
                     "area": "STC",
                     "subarea": "STC",
                     "classificacao": "Ciclo+10",
@@ -865,6 +1045,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "MANUTENÇÃO",
@@ -898,6 +1087,15 @@
                     "meta_21_31": 3
                 },
                 "2026-10": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
+                },
+                "2026-12": {
                     "area": "OBRAS",
                     "subarea": "OBRAS",
                     "classificacao": "Ciclo+10",
@@ -945,6 +1143,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "MANUTENÇÃO",
@@ -985,6 +1192,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 3,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
                 }
             },
             "area": "STC",
@@ -1018,6 +1234,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "MANUTENÇÃO",
                     "subarea": "RD",
                     "classificacao": "Inspeção",
@@ -1065,6 +1290,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "MANUTENÇÃO",
@@ -1098,6 +1332,15 @@
                     "meta_21_31": 2
                 },
                 "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
+                },
+                "2026-12": {
                     "area": "MANUTENÇÃO",
                     "subarea": "RD",
                     "classificacao": "Ciclo+10",
@@ -1145,6 +1388,15 @@
                     "meta_01_10": 4,
                     "meta_11_20": 3,
                     "meta_21_31": 3
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "STC",
@@ -1178,6 +1430,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "MANUTENÇÃO",
                     "subarea": "RD",
                     "classificacao": "Inspeção",
@@ -1225,6 +1486,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "STC",
@@ -1265,6 +1535,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "STC",
@@ -1298,6 +1577,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "STC",
                     "subarea": "STC",
                     "classificacao": "Inspeção",
@@ -1345,6 +1633,15 @@
                     "meta_01_10": 4,
                     "meta_11_20": 3,
                     "meta_21_31": 3
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "MANUTENÇÃO",
@@ -1385,6 +1682,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 }
             },
             "area": "MANUTENÇÃO",
@@ -1425,6 +1731,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "STC",
@@ -1458,6 +1773,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "OBRAS",
                     "subarea": "OBRAS",
                     "classificacao": "Inspeção",
@@ -1505,6 +1829,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "RECUPERAÇÃO",
@@ -1545,6 +1878,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "OBRAS",
@@ -1585,6 +1927,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 8,
+                    "meta_01_10": 3,
+                    "meta_11_20": 3,
+                    "meta_21_31": 2
                 }
             },
             "area": "STC",
@@ -1618,6 +1969,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "MANUTENÇÃO",
                     "subarea": "AT",
                     "classificacao": "Inspeção",
@@ -1665,6 +2025,15 @@
                     "meta_01_10": 4,
                     "meta_11_20": 3,
                     "meta_21_31": 3
+                },
+                "2026-12": {
+                    "area": "STC",
+                    "subarea": "STC",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "STC",
@@ -1698,6 +2067,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "AT",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "MANUTENÇÃO",
                     "subarea": "AT",
                     "classificacao": "Inspeção",
@@ -1745,6 +2123,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "OBRAS",
@@ -1785,6 +2172,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "MANUTENÇÃO",
+                    "subarea": "RD",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 10,
+                    "meta_01_10": 4,
+                    "meta_11_20": 3,
+                    "meta_21_31": 3
                 }
             },
             "area": "MANUTENÇÃO",
@@ -1818,6 +2214,15 @@
                     "meta_21_31": 0
                 },
                 "2026-10": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
+                },
+                "2026-12": {
                     "area": "OBRAS",
                     "subarea": "OBRAS",
                     "classificacao": "Inspeção",
@@ -1865,6 +2270,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "RECUPERAÇÃO",
+                    "subarea": "RECUPERAÇÃO",
+                    "classificacao": "Inspeção",
+                    "meta_mes": 2,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 0
                 }
             },
             "area": "RECUPERAÇÃO",
@@ -1905,6 +2319,15 @@
                     "meta_01_10": 1,
                     "meta_11_20": 1,
                     "meta_21_31": 0
+                },
+                "2026-12": {
+                    "area": "RELACIONAMENTO",
+                    "subarea": "RELACIONAMENTO",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 3,
+                    "meta_01_10": 1,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
                 }
             },
             "area": "RELACIONAMENTO",
@@ -1938,6 +2361,15 @@
                     "meta_21_31": 1
                 },
                 "2026-10": {
+                    "area": "OBRAS",
+                    "subarea": "OBRAS",
+                    "classificacao": "Ciclo+10",
+                    "meta_mes": 4,
+                    "meta_01_10": 2,
+                    "meta_11_20": 1,
+                    "meta_21_31": 1
+                },
+                "2026-12": {
                     "area": "OBRAS",
                     "subarea": "OBRAS",
                     "classificacao": "Ciclo+10",

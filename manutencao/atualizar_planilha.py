@@ -152,6 +152,26 @@ def publico(inspetores, inspecoes, prefixo, atualizado, base):
                           for i in inspecoes if i['matricula'] in mapa]}
 
 
+def atualizar_cadastro_publicado(base, atual):
+    """Atualiza apenas metas; conserva matrículas reais, nomes e histórico do kit."""
+    publicado = {i['matricula']: i for i in atual['inspetores']}
+    pessoas = base['PMS']['inspetores']
+    esperados = {f'INSPETOR_{n:02d}' for n in range(1, len(pessoas) + 1)}
+    if len(publicado) != len(atual['inspetores']) or set(publicado) != esperados:
+        raise ValueError('O cadastro de colaboradores mudou. Peça um kit atualizado antes de continuar.')
+    campos = ('area', 'subarea', 'classificacao', 'meta_mes', 'meta_01_10',
+              'meta_11_20', 'meta_21_31', 'metas_por_referencia', 'referencia_base')
+    for numero, pessoa in enumerate(pessoas, start=1):
+        cadastro = publicado[f'INSPETOR_{numero:02d}']
+        nome = ' '.join(str(pessoa['nome']).split()[:2]).title()
+        if cadastro['nome'] != nome:
+            raise ValueError('A identidade/ordem dos colaboradores mudou. Peça um kit atualizado.')
+        for campo in campos:
+            pessoa.pop(campo, None)
+            if campo in cadastro:
+                pessoa[campo] = copy.deepcopy(cadastro[campo])
+
+
 def preparar(projeto):
     pasta = projeto / 'scripts/ferias'
     base = ler_json(pasta / 'base.json')
@@ -161,6 +181,7 @@ def preparar(projeto):
         if not mesma_base and assinatura(atual) != base['assinaturas_publicas'][nome]:
             raise ValueError('O histórico público mudou desde a preparação do kit. '
                              'Não sobrescreva: peça um kit atualizado ao responsável.')
+    atualizar_cadastro_publicado(base, ler_json(projeto / 'data/dados_publico.json'))
     estado_path = pasta / 'estado.json'
     estado = ler_json(estado_path) if estado_path.exists() else {'base_id': base['id'], 'registros': []}
     if estado['base_id'] != base['id']:
