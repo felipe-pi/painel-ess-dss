@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "28/12/2026 08:49",
+    "atualizado_em": "29/12/2026 08:03",
     "modo_atualizacao": "planilha",
     "base_historica_id": "0b26f4f9ebb0fbf7090fcc23860c2f32782e8db89c7cdaf64d365c55d9ac206b",
     "base_historica_em": "16/11/2026 08:27",
@@ -4591,6 +4591,10 @@
         {
             "matricula": "INSPETOR_09",
             "data": "2026-12-16"
+        },
+        {
+            "matricula": "INSPETOR_09",
+            "data": "2026-12-24"
         },
         {
             "matricula": "INSPETOR_09",
@@ -14721,6 +14725,14 @@
             "data": "2026-11-30"
         },
         {
+            "matricula": "INSPETOR_25",
+            "data": "2026-12-23"
+        },
+        {
+            "matricula": "INSPETOR_25",
+            "data": "2026-12-28"
+        },
+        {
             "matricula": "INSPETOR_18",
             "data": "2024-03-19"
         },
@@ -17103,6 +17115,14 @@
         {
             "matricula": "INSPETOR_40",
             "data": "2026-12-17"
+        },
+        {
+            "matricula": "INSPETOR_40",
+            "data": "2026-12-28"
+        },
+        {
+            "matricula": "INSPETOR_40",
+            "data": "2026-12-28"
         },
         {
             "matricula": "INSPETOR_47",
